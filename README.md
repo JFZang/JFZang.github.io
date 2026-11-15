@@ -7,16 +7,12 @@ This repository is organised by content type so it can grow without cluttering t
 ├── index.html                  # Main website entry point
 ├── assets/
 │   ├── css/                    # Site-wide styles
-│   └── documents/              # Public downloads, including the CV PDF
-├── content/
-│   └── cv/                     # Editable CV content
+│   └── documents/              # Public research downloads
 ├── macro/
 │   ├── EDITORIAL_CHECKLIST.md  # Publishing and quality-control standard
 │   └── 2026/                   # Monthly Macro Views, grouped by year
-└── tools/
-    └── cv/
-        ├── source/             # Source document used for CV export
-        └── ...                 # CV generation and export scripts
+├── market-notes/               # Short-form market commentary
+└── projects/                   # Stock, industry and academic research
 ```
 
 ## Adding a Macro View
